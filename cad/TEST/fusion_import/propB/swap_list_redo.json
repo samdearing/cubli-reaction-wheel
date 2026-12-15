@@ -1,0 +1,177 @@
+[
+ {
+  "kind": "part",
+  "group": "Star point",
+  "old": "Bulk cap 470 uF 35 V low-ESR (10 x 16, Rubycon 35ZLH470MEFC10X16)",
+  "new": "Bulk cap 470 uF 35 V low-ESR (10 x 16, Rubycon 35ZLH470MEFC10X16)",
+  "file": "star_9.step"
+ },
+ {
+  "kind": "part",
+  "group": "Star point",
+  "old": "Bulk cap end disc",
+  "new": "Bulk cap end disc",
+  "file": "star_10.step"
+ },
+ {
+  "kind": "part",
+  "group": "Star point",
+  "old": "Bulk cap stripe (-)",
+  "new": "Bulk cap stripe (-)",
+  "file": "star_11.step"
+ },
+ {
+  "kind": "part",
+  "group": "Star point",
+  "old": "Bulk cap leads",
+  "new": "Bulk cap leads",
+  "file": "star_12.step"
+ },
+ {
+  "kind": "part",
+  "group": "Star point",
+  "old": "Star board (perfboard 10 x 10, vertical, hangs from the floor)",
+  "new": "Star board (perfboard 10 x 10, vertical, hangs from the floor)",
+  "file": "star_13.step"
+ },
+ {
+  "kind": "part",
+  "group": "Star point",
+  "old": "Star VM+ bus (solder strip)",
+  "new": "Star VM+ bus (solder strip)",
+  "file": "star_14.step"
+ },
+ {
+  "kind": "part",
+  "group": "Star point",
+  "old": "Star GND bus (solder strip)",
+  "new": "Star GND bus (solder strip)",
+  "file": "star_15.step"
+ },
+ {
+  "kind": "tray",
+  "group": "Tray rev I proposal",
+  "old": "Electronics tray rev I (proposal body)",
+  "new": "Electronics tray rev I (proposal body)",
+  "file": "tray_I_B.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W1",
+  "old": "main feed + (Pololu - star)",
+  "new": "main feed + (Pololu - star)",
+  "file": "wire_5.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W1",
+  "old": "main feed - (Pololu - star)",
+  "new": "main feed - (Pololu - star)",
+  "file": "wire_6.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W2",
+  "old": "VM pair Mini 1 (+z motor) +",
+  "new": "VM pair Mini 1 (+z motor) +",
+  "file": "wire_7.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W2",
+  "old": "VM pair Mini 1 (+z motor) -",
+  "new": "VM pair Mini 1 (+z motor) -",
+  "file": "wire_8.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W2",
+  "old": "VM pair Mini 2 (+x motor) +",
+  "new": "VM pair Mini 2 (+x motor) +",
+  "file": "wire_11.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W2",
+  "old": "VM pair Mini 2 (+x motor) -",
+  "new": "VM pair Mini 2 (+x motor) -",
+  "file": "wire_12.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W2",
+  "old": "VM pair Mini 3 (-y motor) +",
+  "new": "VM pair Mini 3 (-y motor) +",
+  "file": "wire_15.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W2",
+  "old": "VM pair Mini 3 (-y motor) -",
+  "new": "VM pair Mini 3 (-y motor) -",
+  "file": "wire_16.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W4",
+  "old": "ctl M2 - Mini 3 (-y motor) GND",
+  "new": "ctl M2 - Mini 3 (-y motor) GND",
+  "file": "wire_37.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W4",
+  "old": "ctl M2 - Mini 3 (-y motor) IN1",
+  "new": "ctl M2 - Mini 3 (-y motor) IN1",
+  "file": "wire_38.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W4",
+  "old": "ctl M2 - Mini 3 (-y motor) IN2",
+  "new": "ctl M2 - Mini 3 (-y motor) IN2",
+  "file": "wire_39.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W4",
+  "old": "ctl M2 - Mini 3 (-y motor) IN3",
+  "new": "ctl M2 - Mini 3 (-y motor) IN3",
+  "file": "wire_40.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W4",
+  "old": "ctl M2 - Mini 3 (-y motor) EN",
+  "new": "ctl M2 - Mini 3 (-y motor) EN",
+  "file": "wire_41.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W7",
+  "old": "UBEC input +",
+  "new": "UBEC input +",
+  "file": "wire_71.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W7",
+  "old": "UBEC input -",
+  "new": "UBEC input -",
+  "file": "wire_72.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W7",
+  "old": "UBEC 5 V out +",
+  "new": "UBEC 5 V out +",
+  "file": "wire_73.step"
+ },
+ {
+  "kind": "wire",
+  "run": "W7",
+  "old": "UBEC 5 V out -",
+  "new": "UBEC 5 V out -",
+  "file": "wire_74.step"
+ }
+]
