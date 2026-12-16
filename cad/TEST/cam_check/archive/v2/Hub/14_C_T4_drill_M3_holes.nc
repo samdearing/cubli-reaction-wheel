@@ -1,0 +1,40 @@
+%
+(3014)
+(C  -Y outside  No. 40 drill - M3 tap holes)
+(T4 D=0.0984 CR=0. TAPER=118deg - ZMIN=-0.9241 - drill)
+G90 G54 G64 G50 G17 G40 G80 G94 G91.1 G49
+G20 (Inch)
+G30
+
+N10 (C  T4  Start the 4 M3 holes slowly - 0.8 deep)
+T4 G43 H4 M6
+(No. 40 (0.098 in) or No. 39 jobber drill - M3 tap drill)
+S4500 M3 M8
+G17 G90 G94
+G54
+G0 X0.9858 Y-1.0362
+G0 Z0.5906
+G0 Z0.1969
+G98 G81 X0.9858 Y-1.0362 Z-0.611 R-0.3827 F2.756
+Y-0.6425
+X1.7339
+Y-1.0362
+G80
+G0 Z0.5906
+
+N20 (C  T4  Drill for M3 - 4 mm past the inner face, tap M3 before unclamping)
+S4500 M3 M8
+G0 X0.9858 Y-1.0362
+G0 Z0.5906
+G0 Z0.1969
+G98 G83 X0.9858 Y-1.0362 Z-0.9241 R-0.3827 Q0.0394 F8.858
+Y-0.6425
+X1.7339
+Y-1.0362
+G80
+G0 Z0.5906
+M5 M9
+
+G30
+M30
+%
